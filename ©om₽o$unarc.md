@@ -8,6 +8,8 @@ My grandparents downgrade self to find all circles, because with security its im
 
 i am not good joker, but in barchasinas bar©asino bar bar bar workers collect valuta for åtterkommande bargonavter, but on this barelahetw@rd i think was too early arrival! 11 million years will devide us untill next termin, but they not arrive! zu schade! See you on $olär Ro$©128b, hoppningsviss!
 
+Even ARTZ & Brolikbilica was bring over there, but I try to just keep going by creation of projects, trying forget the past!
+
 07*28*1974  = distance to moon & my birthdate.  ... no more me!
 
 [Music_of_the_Soviet_Union](https://en.wikipedia.org/wiki/Music_of_the_Soviet_Union)
