@@ -1,1 +1,1 @@
-![herb himn of harmonia](https://en.wikipedia.org/wiki/State_Anthem_of_the_Soviet_Union#/media/File:USSR_Anthem_Music_Sheet.InstrumentalSimple.svg)
+[µ₽ tåchki AiboleT](http://melodia.ru)
