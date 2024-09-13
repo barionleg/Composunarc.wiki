@@ -8,4 +8,5 @@ https://barionleg.github.io/Composunarc/index1b0e.html
 ![image](https://github.com/user-attachments/assets/b7547e54-314c-4b18-9d44-bad3f676deb1)
 ![image](https://github.com/user-attachments/assets/5bd50a38-2eb8-4f97-91fd-f3b51987a6e6)
 ![image](https://github.com/user-attachments/assets/bd37210c-4227-4f0d-8358-69039e0ebdca)
-![image](https://github.com/user-attachments/assets/7f83eeea-544a-4c75-9d20-a43555a573a5)
+
+Archiv: Irakli d'BAЯRlი჻ბ.
