@@ -1,4 +1,5 @@
-Welcome to the khannotations wiki!
+[Welcome to the wiki!
+](https://github.com/barionleg/khannotations/wiki/Home/)
 
 https://en.wikipedia.org/wiki/Kahnotation
 
