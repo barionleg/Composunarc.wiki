@@ -1,5 +1,4 @@
-[Welcome to the Composunarc wiki!
-](https://github.com/barionleg/Composunarc/wiki/)
+[Welcome to the Composunarc wiki!](https://github.com/barionleg/Composunarc/wiki/)
 
 
 It's about kod && webb or code & web like you more know, about gen and family who created sô called ORd translation or ÅRd, no matter who proffit with it or retranslate, like even so called PIONEER & VOYAGER STATIONS, bringing free & technologies to save NATURE & keep healthy KLIMMAT or VÄdER; till och med speech to talk & contrare TECH, dass heiist Automatic SPEECH TÅLKNINg ERREICHT & proud will say @ other *planets: "AUS TER E ICH" ihåpp med ...  
