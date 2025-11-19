@@ -1,6 +1,6 @@
 [Welcome to the geat wiki!](https://github.com/barionleg/geat/wiki)
 
-ComPoSARC sience 1932 (Composers & Architect Unions and Journal ნიანგი (actually ჼიJANgㅎ = БиЖАнგი; but misunderstooded) 🐊 КРОКОДИЛ, on Physic Chemie d'wÅRdginal enad dialectic Pycckuü = uR. & ka / ge / bÆRgsJÄNg; all was Ebernawvaked, like other directions of ThE SAME TRÄd🌳b [ძროხ](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი)ჰ[უნდი](ttps://ka.wikipedia.org/wiki/თბილისის_სახელმწიფო_სამედიცინო_უნივერსიტეტი))
+ComPoSARC sience 1932 (Composers & Architect Unions and Journal ნიანგი (actually ჼიJANgㅎ = БиЖАнგი; but misunderstooded) 🐊 КРОКОДИЛ, on Physic Chemie d'wÅRdginal enad dialectic Pycckuü = uR. & ka / ge / bÆRgsJÄNg; all was Ebernawvaked, like other directions of ThE SAME TRÄd🌳b [ძროხ](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი)ჰ[უნდი](https://ka.wikipedia.org/wiki/თბილისის_სახელმწიფო_სამედიცინო_უნივერსიტეტი))
 
 ![image](https://github.com/barionleg/geat/assets/102619282/f00c87b0-5a09-4dff-9c18-60276b156b8c)
 
