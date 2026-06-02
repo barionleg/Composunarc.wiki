@@ -1,6 +1,6 @@
 [Welcome to the Composunarc wiki!](https://github.com/barionleg/Composunarc/wiki/)
 
-ComPoSARC sience 1932 (Composers & Architect Unions and Journal ნიანგი (actually ჼიJANgㅎ = БиЖАнგი; but misunderstooded) 🐊 КРОКОДИЛ, on Physic Chemie d'wÅRdginal enad dialectic Pycckuü = uR. & ka / ge / bÆRgsJÄNg; all was Ebernawvaked, like other directions of ThE SAME TRÄd🌳b [ძროხ](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი)ჰ[უნდი](https://ka.wikipedia.org/wiki/თბილისის_სახელმწიფო_სამედიცინო_უნივერსიტეტი))
+ComPoSARC sience [©1932](https://ka.wikipedia.org/wiki/საქართველოს_სსრ_კომპოზიტორთა_კავშირი) (Composers & Architect Unions and Journal ნიანგი (actually ჼიJANgㅎ = БиЖАнგი; but misunderstooded) 🐊 КРОКОДИЛ, on Physic Chemie d'wÅRdginal enad dialectic Pycckuü = uR. & ka / ge / bÆRgsJÄNg; all was Ebernawvaked, like other directions of ThE SAME TRÄd🌳b [ძროხ](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი)ჰ[უნდი](https://ka.wikipedia.org/wiki/თბილისის_სახელმწიფო_სამედიცინო_უნივერსიტეტი))
 
 It's about kod && webb or code & web like you more know, about gen and family who created sô called ORd translation or ÅRd, no matter who proffit with it or retranslate, like even so called PIONEER & VOYAGER STATIONS, bringing free & technologies to save NATURE & keep healthy KLIMMAT or VÄdER; till och med speech to talk & contrare TECH, dass heiist Automatic SPEECH TÅLKNINg ERREICHT & proud will say @ other *planets: "AUS TER E ICH" ihåpp med ...  
 
