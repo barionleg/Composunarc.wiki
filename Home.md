@@ -1,5 +1,7 @@
 [Welcome to the Composunarc wiki!](https://github.com/barionleg/Composunarc/wiki/)
 
+[საქართველოს_კომპოზიტორთა_კავშირი Georgien Composers Union Sciens ©1932 In Cooperation with G.ARChitect Union & Journal Chemical ЯReview by Erecle, wich arrive Crocodil, because not everybody could read right ჼიJAჼgi ⟨reværsalt ⟩ იдNALიБ = idNA_Lib/LöB, Лёв, original was on HögbÆRgs hAgel WiNstitutet სეტყვა & სიტყვა, SETKVA & SiTKWA; but Physic Chemie Ski Py_C_ckuü = РуССкий was not known to masses, even Computer or Ordinator keyboard structure for future was known just for a Ingenieures or Doctors, whos plan about to build Webb_Cites used by wrong people, bring to Artists & to Doctors & Ingenieurs so called Gulag & Constlagers, because people who was not able to read those dayries, didn't knew whats mean ССЫЛКА 🔗 = Link, because word "ССЫЛКА" also equal deportation, exile to Siberia;](https://ka.wikipedia.org/wiki/საქართველოს_კომპოზიტორთა_კავშირი)/
+
 https://barionleg.github.io/Composunarc/index1b0e.html
 
 ComPoSARC sience [©1932](https://ka.wikipedia.org/wiki/საქართველოს_სსრ_კომპოზიტორთა_კავშირი) (Composers & Architect Unions and Journal ნიანგი (actually ჼიJANgㅎ = БиЖАнგი; but misunderstooded) 🐊 КРОКОДИЛ, on Physic Chemie d'wÅRdginal enad dialectic Pycckuü = uR. & ka / ge / bÆRgsJÄNg; all was Ebernawvaked, like other directions of ThE SAME TRÄd🌳b [ძროხ](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი)ჰ[უნდი](https://ka.wikipedia.org/wiki/თბილისის_სახელმწიფო_სამედიცინო_უნივერსიტეტი))
